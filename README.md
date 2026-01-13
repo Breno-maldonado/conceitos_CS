@@ -6,7 +6,7 @@ Este projeto contém uma série de exercícios práticos em C# focados nos funda
 
 - Listas (List<T>)
 
-- ntrada de dados pelo console
+- Entrada de dados pelo console
 
 - Conversão de tipos
 
